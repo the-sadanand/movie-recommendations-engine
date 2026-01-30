@@ -1,0 +1,35 @@
+# Ignore Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ignore virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore git
+.git/
+.gitignore
+
+# Ignore local environment files
+.env
+.env.*
+
+# Ignore output and data cache
+output/
+data/processed_movies.csv
